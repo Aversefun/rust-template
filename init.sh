@@ -1,5 +1,5 @@
 #!/bin/bash
-cargo init
+cargo init $@
 
 sed s/0.1.0/1.0.0-devel/ Cargo.toml -i
 
